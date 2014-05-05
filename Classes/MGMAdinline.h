@@ -15,7 +15,6 @@
 #import <Adium/AICorePluginLoader.h>
 #import <Adium/AIContentControllerProtocol.h>
 #import <Adium/AIInterfaceControllerProtocol.h>
-#import "WebKit Message View/AIWebKitMessageViewController.h"
 
 @interface MGMAdinline : AIPlugin <AIHTMLContentFilter> {
 	BOOL allowsStrangers;

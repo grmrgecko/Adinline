@@ -12,7 +12,7 @@
 NSString * const MGMAIAllowStrangers = @"MGMAIAllowStrangers";
 
 @protocol MGMChatViewController <AIChatViewController>
-- (AIWebKitMessageViewController *)messageDisplayController;
+- (id)messageDisplayController;
 @end
 
 @implementation MGMAdinline
